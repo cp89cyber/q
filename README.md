@@ -103,6 +103,7 @@ Our [wiki][] contains a number of useful resources, including:
 - If you want materials that introduce the promise concept generally, and the
   below tutorial isn't doing it for you, check out our collection of
   [presentations, blog posts, and podcasts][resources].
+- A guide for those [coming from the `async` package](MIGRATING-FROM-ASYNC.md).
 - A guide for those [coming from jQuery's `$.Deferred`][jquery].
 
 We'd also love to have you join the Q-Continuum [mailing list][].
@@ -882,4 +883,3 @@ You can view the results of the Q test suite [in your browser][tests]!
 
 Copyright 2009–2017 Kristopher Michael Kowal and contributors
 MIT License (enclosed)
-
